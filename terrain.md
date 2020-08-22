@@ -13,3 +13,5 @@
 - [Procedural Terrain Tutorial in Godot Engine - Part 3 Creating Day Cycles and Water Shader](https://www.youtube.com/watch?v=4gIC8MWPkC0)
 
 - [Smooth Voxel Terrain Generation In Godot](https://www.youtube.com/watch?v=i-AskdAeOnI)
+
+- [Model in Godot 3.1 with CSG: Constructive Solid Geometry (tutorial)](https://www.youtube.com/watch?v=fL76VNl2_5Q)
