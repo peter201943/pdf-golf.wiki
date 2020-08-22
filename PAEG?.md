@@ -1,1 +1,0 @@
-<h1>Extra Thicc Heading</h1>
