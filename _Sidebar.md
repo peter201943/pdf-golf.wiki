@@ -1,22 +1,22 @@
 
 # Contents
 
-## [general](https://github.com/peter201943/pdf-golf/wiki/general)
+## [General](general)
 
 - ### [Home](https://github.com/peter201943/pdf-golf/wiki)
 
-- ### [Project Guidelines](https://github.com/peter201943/pdf-golf/wiki/Project-Guidelines)
+- ### [Project Guidelines](Project-Guidelines)
 
-- ### [project management](https://github.com/peter201943/pdf-golf/wiki/project-management)
+- ### [Project Management](project-management)
 
-## [design](design)
+## [Design](design)
 
-## [work](https://github.com/peter201943/pdf-golf/wiki/work)
+## [Sprints](work)
 
-- ### [Goals for First Sprint](https://github.com/peter201943/pdf-golf/wiki/Goals-for-First-Sprint)
+- ### [1](Goals-for-First-Sprint)
 
-## [tech](https://github.com/peter201943/pdf-golf/wiki/tech)
+## [Tech](tech)
 
-- ### [networking](https://github.com/peter201943/pdf-golf/wiki/networking)
+- ### [Networking](Networking)
 
-- ### [terrain](https://github.com/peter201943/pdf-golf/wiki/terrain)
+- ### [Terrain](terrain)
