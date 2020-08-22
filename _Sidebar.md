@@ -11,7 +11,7 @@
 - ### [overview](overview)
 - ### [crazy idea](crazy-idea)
 
-## [Sprints](work)
+## [Sprints](sprints)
 
 - ### [Sprint 1](Goals-for-First-Sprint)
 
