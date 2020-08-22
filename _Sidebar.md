@@ -13,7 +13,7 @@
 
 ### [Goals for First Sprint](https://github.com/peter201943/pdf-golf/wiki/Goals-for-First-Sprint)
 
-## tech
+## [tech](https://github.com/peter201943/pdf-golf/wiki/tech)
 
 ### [networking](https://github.com/peter201943/pdf-golf/wiki/networking)
 
