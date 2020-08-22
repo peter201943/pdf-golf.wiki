@@ -13,7 +13,7 @@
 
 ## [Sprints](work)
 
-- ### [1](Goals-for-First-Sprint)
+- ### [\_\_1\_\_](Goals-for-First-Sprint)
 
 ## [Tech](tech)
 
