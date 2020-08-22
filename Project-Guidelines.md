@@ -6,8 +6,6 @@
 ### names
 
 #### branches
-
-##### branch names
 - use `PascalCase`
 - use a specific name, what exactly do you seek to accomplish?
 
