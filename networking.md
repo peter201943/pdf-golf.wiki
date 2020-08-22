@@ -1,5 +1,8 @@
 
 
+# networking
+
+
 ## examples
 - [Multiplayer FPS Dedicated Server](https://github.com/wamiqurrehman093/network-fps-ds)
 
@@ -13,12 +16,13 @@
 
 
 ## Steps (win10)
+ 1. Visit [`whatsmyip.org`](https://www.whatsmyip.org/) and copy this address (this is your **`External Address`**)
  1. Open a **Command Prompt** (`ctrl` + `r`, `cmd`)
  2. Type `ipconfig /all` and press Enter
  3. Copy the following `Wireless LAN adapter Wi-Fi` properties:  
-    `IPv4 Address`  
-    `Subnet Mask`  
-    `Default Gateway` (make sure it is the IPv4 address (10.0.0.2) and not the IPv6 address (fe80::966c:3982:defa:001))  
+    **`IPv4 Address`**  
+    **`Subnet Mask`**  
+    **`Default Gateway`** (make sure it is the IPv4 address (`10.0.0.2`) and not the IPv6 address (`fe80::966c:3982:defa:001`))  
  4. Open the **Control Panel**
  5. Open **Network and Internet**
  6. Open **Network and Sharing Center**
@@ -27,17 +31,17 @@
  9. Choose **Internet Protocol Version 4 (TCP/IPv4)** from the list
 10. Click **Use the following IP address**
 11. Set the **following properties** to the ones copied from the **Command Prompt**:  
-    **IP address**: `IPv4 Address`  
-    **Subnet mask**: `Subnet Mask`  
-    **Default gateway**: `Default Gateway`  
+    **IP address**: **`IPv4 Address`**  
+    **Subnet mask**: **`Subnet Mask`**  
+    **Default gateway**: **`Default Gateway`**  
 12. Access your router
 13. Enable **Port Forwarding**
 14. Choose your computer (might need to pick `MAC` address)
-15. Choose port `5000` (or something akin to that)
+15. Choose port **`5000`**
 16. Launch the **Game Server**
-17. Allow **Clients** to connect
+17. **Clients** connect to your **`External Address`** on port **`5000`**
 18. *...(gameplay happens)...*
-19. End the game
+19. The game ends
 20. Close the **Game Server**
 21. Turn off **Port Forwarding** on your router
 22. Reset your adapter to **Automatically generate an IP address**
