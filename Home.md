@@ -20,4 +20,4 @@ Do note that you can use *all* the usual **markdown** tricks, including
 
 
 ## See This
-[mcMMO's Excellent Wiki Pages](https://github.com/mcMMO-Dev/mcMMO/wiki)
+***[mcMMO's Excellent Wiki Pages](https://github.com/mcMMO-Dev/mcMMO/wiki)***
