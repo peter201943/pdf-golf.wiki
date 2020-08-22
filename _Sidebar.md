@@ -9,6 +9,8 @@
 
 - ### [project management](https://github.com/peter201943/pdf-golf/wiki/project-management)
 
+## [design](design)
+
 ## [work](https://github.com/peter201943/pdf-golf/wiki/work)
 
 - ### [Goals for First Sprint](https://github.com/peter201943/pdf-golf/wiki/Goals-for-First-Sprint)
