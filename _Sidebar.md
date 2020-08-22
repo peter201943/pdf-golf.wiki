@@ -1,7 +1,7 @@
 
 # Contents
 
-## general
+## [general](https://github.com/peter201943/pdf-golf/wiki/general)
 
 - ### [Home](https://github.com/peter201943/pdf-golf/wiki)
 
