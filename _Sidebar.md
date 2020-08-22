@@ -1,9 +1,8 @@
 
 # Contents
 
-## [General](general)
+## [Home](home)
 
-- ### [Home](https://github.com/peter201943/pdf-golf/wiki)
 - ### [Project Guidelines](Project-Guidelines)
 - ### [Project Management](project-management)
 
