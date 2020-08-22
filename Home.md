@@ -17,3 +17,7 @@ Do note that you can use *all* the usual **markdown** tricks, including
 [links to websites](google.com)
 
 ***and so on!***
+
+
+## See This
+[mcMMO's Excellent Wiki Pages](https://github.com/mcMMO-Dev/mcMMO/wiki)
