@@ -11,6 +11,8 @@
 
 ## [Design](design)
 
+- ### [crazy idea](crazy-idea)
+
 ## [Sprints](work)
 
 - ### [Sprint 1](Goals-for-First-Sprint)
