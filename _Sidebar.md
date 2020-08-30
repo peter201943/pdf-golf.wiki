@@ -3,7 +3,6 @@
 
 ## [Home](home)
 
-- ### [Project Guidelines](project-guidelines)
 - ### [Project Management](project-management)
 - ### [Getting Started](getting-started)
 
