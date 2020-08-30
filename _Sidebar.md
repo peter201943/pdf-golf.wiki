@@ -3,8 +3,9 @@
 
 ## [Home](home)
 
-- ### [Project Guidelines](Project-Guidelines)
+- ### [Project Guidelines](project-guidelines)
 - ### [Project Management](project-management)
+- ### [Getting Started](getting-started)
 
 ## [Design](design)
 
@@ -13,11 +14,11 @@
 
 ## [Sprints](sprints)
 
-- ### [Sprint 1](Goals-for-First-Sprint)
+- ### [Sprint 1](goals-for-first-sprint)
 
 ## [Tech](tech)
 
-- ### [Networking](Networking)
+- ### [Networking](networking)
 - ### [Terrain](terrain)
 - ### [Tutorials](tutorials)
 - ### [Limit Text Entry](limit-text-entry)
