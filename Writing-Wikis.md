@@ -2,7 +2,7 @@
 
 # Writing Wikis
 
-## this wiki
+## This wiki
 1. Create a **new page**
 2. Choose a reasonable one-to-two word name with spaces  
    **GOOD**: `gameplay managment` or `microservices deployment`  
