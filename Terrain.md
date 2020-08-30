@@ -1,6 +1,6 @@
 
 
-## terrain
+## Terrain
 
 - [Terrain in Godot 3.1 - Tutorial](https://www.youtube.com/watch?v=3JM6L-aEQdE)
 
