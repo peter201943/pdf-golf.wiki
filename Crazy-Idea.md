@@ -1,4 +1,4 @@
-# crazy idea
+# Crazy Idea
 
 - ok, what if the golf ball was *really big*?
     - like, the size of a house or whatver
