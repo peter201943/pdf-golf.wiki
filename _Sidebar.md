@@ -8,8 +8,8 @@
 
 ## [Design](design)
 
-- ### [overview](overview)
-- ### [crazy idea](crazy-idea)
+- ### [Overview](overview)
+- ### [Crazy Idea](crazy-idea)
 
 ## [Sprints](sprints)
 
@@ -19,11 +19,11 @@
 
 - ### [Networking](Networking)
 - ### [Terrain](terrain)
-- ### [tutorials](tutorials)
+- ### [Tutorials](tutorials)
 - ### [Limit Text Entry](limit-text-entry)
 
 ## [Documentation](documentation)
 
-- ### [writing wikis](writing-wikis)
+- ### [Writing Wikis](writing-wikis)
 
 
