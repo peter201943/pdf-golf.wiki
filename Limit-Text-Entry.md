@@ -10,4 +10,6 @@
   - check if key is allowed
     - add key to textbox only if it is allowed
     - alert user if key is invalid
+- **[How to restrict specified input in a TextEdit Box ?](https://www.reddit.com/r/godot/comments/cqozz7/how_to_restrict_specified_input_in_a_textedit_box/)**
+  - most elegant solution
 
