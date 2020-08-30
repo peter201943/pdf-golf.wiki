@@ -7,10 +7,10 @@
       / /  .'                                         |
 jgs^^^^^^^`^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ```
-**[HOME](home)**|
-**[DESIGN](design)** |
-**[SPRINTS](sprints)** |
-**[TECH](tech)** |
-**[DOCUMENTATION](documentation)** |
-**[CONTENT CREATION](content-creation)** |
+**[HOME](home) |**
+**[DESIGN](design) |**
+**[SPRINTS](sprints) |**
+**[TECH](tech) |**
+**[DOCUMENTATION](documentation) |**
+**[CONTENT CREATION](content-creation) |**
 **[CODING](coding)**
