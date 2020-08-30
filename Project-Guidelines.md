@@ -1,25 +1,25 @@
 
-# guidelines
+# Project Guidelines
 
-## official
+## Official
 
-### names
+### Names
 
-#### branches
+#### Branches
 - use `PascalCase`
-- use a specific name, what exactly do you seek to accomplish?
+- be specific, what exactly do you seek to accomplish?
 
 
 
 
-## references
+## References
 
-### names
+### Names
 
-#### external
+#### External
 - [Case Styles: Camel, Pascal, Snake, and Kebab Case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841)
 
-#### examples
+#### Examples
 - `camelCase`
 - `PascalCase`
 - `snake_case`
