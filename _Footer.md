@@ -7,4 +7,10 @@
       / /  .'                                         |
 jgs^^^^^^^`^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ```
-**[HOME](https://github.com/peter201943/pdf-golf/wiki)** | **[TECH](https://github.com/peter201943/pdf-golf/wiki/tech)** | **[SPRINTS](https://github.com/peter201943/pdf-golf/wiki/sprints)**  
+**[HOME](home)**|
+**[DESIGN](design)** |
+**[SPRINTS](sprints)** |
+**[TECH](tech)** |
+**[DOCUMENTATION](documentation)** |
+**[CONTENT CREATION](content-creation)** |
+**[CODING](coding)**
