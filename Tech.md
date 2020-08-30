@@ -1,8 +1,10 @@
 
+# Tech
 
-## Tech
+## About
+... some helpful info here ...
 
-## pages
+## Pages
 - ### [networking](networking)
 - ### [terrain](terrain)
 - ### [tutorials](tutorials)
