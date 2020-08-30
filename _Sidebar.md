@@ -30,6 +30,6 @@
 
 ## [Content](content)
 
-- ### [Map Conventions](map-conventions)
+- ### [Scene Conventions](scene-conventions)
 
 
