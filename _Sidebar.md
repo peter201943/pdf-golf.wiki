@@ -28,7 +28,7 @@
 - ### [Writing Wikis](writing-wikis)
 - ### [Writing Issues](writing-issues)
 
-## [Content](content)
+## [Content Creation](content-creation)
 
 - ### [Scene Conventions](scene-conventions)
 
