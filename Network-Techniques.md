@@ -5,7 +5,7 @@
 - Nothing matters more than *TIME*
 - any of the following techniques don't matter if the delay time between server and client is too extraordinary
 
-## Finesse
+## Typical Lag Compensation
 - *interpolation*
   - take last state known and lerp to the new state
 - *extrapolation*
@@ -18,13 +18,16 @@
   - have server decide how much slack to cut clients regarding number of actions before validation
   - call this "validation cache"
 - *search history*
-  - on some authority, 
+  - on some authority, record past 1..2 seconds of gameplay
+  - use this to determine whether or not actions would have been possible given a particular time and frame
 
-## Products
-- [Photon Bolt for Unity](https://www.photonengine.com/en/Bolt)
-  - uses client side prediction and trust
-  - some indie adoption
+## RTS Multiplayer
+- send *Remote Procedure Calls* to each player from each player
+- each player must have a copy of every unit
+- each unit receives commands and executes them independently on each machine
+- extremely dependent upon each game instance behaving exactly the same as each other instance
 
 ## Readings
 - [Client-Side Lag Compensation](https://en.wikipedia.org/wiki/Lag#Client-side)
 - [The Making Of Rocket League](https://www.rockpapershotgun.com/2015/09/02/rocket-league-making-of/)
+- [What Every Programmer Needs To Know About Game Networking](https://www.gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/)
