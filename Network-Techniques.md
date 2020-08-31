@@ -1,9 +1,25 @@
 
 # Network Techniques
+- #fixme #refactor
 
-## At the End of the Day
-- Nothing matters more than *TIME*
-- any of the following techniques don't matter if the delay time between server and client is too extraordinary
+## Readings
+- [Client-Side Lag Compensation](https://en.wikipedia.org/wiki/Lag#Client-side)
+- [The Making Of Rocket League](https://www.rockpapershotgun.com/2015/09/02/rocket-league-making-of/)
+- [What Every Programmer Needs To Know About Game Networking](https://www.gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/)
+- [Latency Compensating Methods in Client/Server In-game Protocol Design and Optimization](https://developer.valvesoftware.com/wiki/Latency_Compensating_Methods_in_Client/Server_In-game_Protocol_Design_and_Optimization)
+- [GDC - Networking for Physics Programmers by Glenn Fiedler](https://www.youtube.com/watch?v=Z9X4lysFr64)
+  - fabulous video covering all of the different techniques
+- [How are the ball physics computed with the games netcode?](https://www.reddit.com/r/RocketLeague/comments/3g7uno/how_are_the_ball_physics_computed_with_the_games/ctvz6f5/)
+  - how *Rocket League* handles physics and multiplayer
+
+## Godot References
+- [GDNet3 - ENet in Godot 3](https://github.com/PerduGames/gdnet3)
+- [More Networking in Godot](http://kehomsforge.com/tutorials/multi/gdMoreNetworking/)
+  - comprehensive tutorial series involving many techniques of networking
+- [Snapshot Interplation Demo](https://github.com/empyreanx/godot-snapshot-interpolation-demo)
+- [State Synchronization Demo](https://github.com/empyreanx/godot-state-sync-demo)
+- Nakama for misc data? (NOT hardcore physics)
+- [Meet the Nodes 2017 | Discussion on Godot's online multiplayer API](https://www.youtube.com/watch?v=_-X2YSA6d5k)
 
 ## Typical Lag Compensation
 - *interpolation*
@@ -27,9 +43,6 @@
 - each unit receives commands and executes them independently on each machine
 - extremely dependent upon each game instance behaving exactly the same as each other instance
 
-## Readings
-- [Client-Side Lag Compensation](https://en.wikipedia.org/wiki/Lag#Client-side)
-- [The Making Of Rocket League](https://www.rockpapershotgun.com/2015/09/02/rocket-league-making-of/)
-- [What Every Programmer Needs To Know About Game Networking](https://www.gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/)
-- [Latency Compensating Methods in Client/Server In-game Protocol Design and Optimization](https://developer.valvesoftware.com/wiki/Latency_Compensating_Methods_in_Client/Server_In-game_Protocol_Design_and_Optimization)
-- [GDC - Networking for Physics Programmers by Glenn Fiedler](https://www.youtube.com/watch?v=Z9X4lysFr64)
+
+
+
