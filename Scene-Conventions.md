@@ -8,8 +8,8 @@ Example:
 
 ```yaml
 # File System Tree
-res:
-  map:
+res/:
+  map/:
     Area51.tscn
 ```
 ```yaml
