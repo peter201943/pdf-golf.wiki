@@ -14,7 +14,7 @@ res/:
 ```
 ```yaml
 # In-Game Scene-Tree
-Area51:
+Area51: # root node
   aliens:
   ...
 ```
