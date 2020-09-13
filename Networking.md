@@ -15,7 +15,7 @@
 - [How to Forward Ports on Your Router](https://www.lifewire.com/how-to-port-forward-4163829)
 
 
-## Steps (win10)
+## Server Steps (win10)
  1. Visit [`whatsmyip.org`](https://www.whatsmyip.org/) and copy this address (this is your **`External Address`**)
  1. Open a **Command Prompt** (`ctrl` + `r`, `cmd`)
  2. Type `ipconfig /all` and press Enter
@@ -45,3 +45,13 @@
 20. Close the **Game Server**
 21. Turn off **Port Forwarding** on your router
 22. Reset your adapter to **Automatically generate an IP address**
+
+
+## Client Steps (any)
+ 1. A server instance must be running
+ 2. Find the **`Server External IP Address`**
+ 3. Launch `Client` project
+ 4. Enter the **`Server External IP Address`** into the `IP` field
+ 5. Enter the **`5000`** for the Port
+ 6. Press `Connect` and wait
+
