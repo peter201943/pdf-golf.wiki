@@ -1,6 +1,6 @@
-- # [Home](home)
-  - ## [Project Management](project-management)
-  - ## [Getting Started](getting-started)
+- **[Home](home)**
+  - **[Project Management](project-management)**
+  - **[Getting Started](getting-started)**
 - # [Design](design)
   - ## [Overview](overview)
   - ## [Crazy Idea](crazy-idea)
