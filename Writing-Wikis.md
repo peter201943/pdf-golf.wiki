@@ -15,6 +15,13 @@
 
 
 
+## what really is info?
+- bullets or headers for outlines?
+- pages or sections?
+- max page length?
+- links or copies?
+
+
 
 ## good examples
 - ***[mcMMO's Excellent Wiki Pages](https://github.com/mcMMO-Dev/mcMMO/wiki)***
