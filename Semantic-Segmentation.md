@@ -3,6 +3,9 @@
 ## Links
 - [Godot Quick Tip - Node Paths](https://www.youtube.com/watch?v=Y2eRKkbo5Vw)
 - https://javflores.github.io/object-calisthenics/
+- [What is “point free” style (in Functional Programming)?](https://stackoverflow.com/questions/944446/what-is-point-free-style-in-functional-programming)
+- [Tacit programming](https://en.wikipedia.org/wiki/Tacit_programming)
+- [Pointfree style in Python](https://www.reddit.com/r/Python/comments/mbs7j/pointfree_style_in_python/)
 
 
 ## Bad Code
