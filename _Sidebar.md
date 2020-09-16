@@ -12,6 +12,8 @@
   - **[Terrain](terrain)**
   - **[Tutorials](tutorials)**
   - **[Limit Text Entry](limit-text-entry)**
+  - **[Singletons and Saving](singletons-and-saving)**
+  - **[Semantic Segmentation](semantic-segmentation)**
 - **[Documentation](documentation)**
   - **[Writing Wikis](writing-wikis)**
   - **[Writing Issues](writing-issues)**
