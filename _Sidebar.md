@@ -8,6 +8,7 @@
   - **[Sprint 1](goals-for-first-sprint)**
 - **[Tech](tech)**
   - **[Networking](networking)**
+  - **[Comparing Networking Strategies](comparing-networking-strategies)**
   - **[Network Techniques](network-techniques)**
   - **[Terrain](terrain)**
   - **[Tutorials](tutorials)**
