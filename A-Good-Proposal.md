@@ -4,6 +4,8 @@ assigned:   [peter]
 milestones: []
 ```
 
+# 0: Enable Tool Mode on All Scripts
+
 ## Brief
 - enable anyone using the editor to interact with the game *while they are editing it*
 - this allows us to use the editor to interact with the scene
