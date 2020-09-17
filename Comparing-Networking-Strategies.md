@@ -56,7 +56,7 @@
 
 ![p2p-network](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/P2P-network.svg/200px-P2P-network.svg.png)
 
-- Designated Validation
+- #### Designated Validation
   - Example
     - ???
   - Brief
@@ -71,7 +71,7 @@
   - Strengths
     - **OK** in all cases, but unexplored
 
-- Consensus Validation
+- #### Consensus Validation
   - Example
     - BlockChain
   - Brief
@@ -96,26 +96,33 @@
 
 ![cs-network](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/200px-Server-based-network.svg.png)
 
-- Example
-  - *Counter Strike*
+- #### Headless
+  - Example
+    - *Counter Strike*
+  - Brief
+    - someone is a dedicated MASTER, who controls everyone else's game
+      - often this MASTER is not a player
+    - everyone is *validated* off of this master
+      - means everyone who is not master is not running the **true simulation**
+      - we use "client-side-prediction", and other techniques to compensate for this
+  - Implementation
+    - **EASY**
+      - tutorials everywhere, most common architecture
+  - Validation
+    - Great in all cases
 
-- Brief
-  - someone is a dedicated MASTER, who controls everyone else's game
-    - often this MASTER is not a player
-  - everyone is *validated* off of this master
-    - means everyone who is not master is not running the true simulation
-    - we use "client-side-prediction", and other techniques to compensate for this
-
-- Implementation
-  - **EASY**
-    - tutorials everywhere, most common architecture
-
-- Validation
-  - Great in all cases
-
-
-
-
+- #### Reflective
+  - Example
+    - *Nakama*
+  - Brief
+    - Does **NOT** run **ANY** simulation of **ANY** kind on the server
+    - not suitable for physics simulation, as there is no way to validate it
+  - Implementation
+    - **UNKNOWN**
+      - is custom designed for *Godot*
+      - is NOT popular yet
+  - Validation
+    - NONEXISTANT
 
 
 
