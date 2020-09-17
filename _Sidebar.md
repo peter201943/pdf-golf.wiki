@@ -18,7 +18,6 @@
   - **[Saving](saving)**
   - **[Semantic Segmentation](semantic-segmentation)**
   - **[Audio over Internet](audio-over-internet)**
-  - **[WebRTC](webrtc)**
 - **[Documentation](documentation)**
   - **[Writing Wikis](writing-wikis)**
   - **[Writing Issues](writing-issues)**
