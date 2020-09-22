@@ -53,9 +53,10 @@ I didn't get enough time to finish messing around with cleaning up the network m
   - [ ] **Griefer-Player**
   - [ ] **Golfer-Player**
   - [ ] **Prop-Player**
+- [ ] **Sounds Work on Both Client and Server**
 - [ ] **Health Complete**
-  - [ ] **Players Live**
-  - [ ] **Players lose interaction on death**
+  - [ ] **Players Live (SERVER-SIDE)**
+  - [ ] **Players lose interaction on death (SERVER-SIDE)**
 - [ ] **Golf-Ball Complete**
   - [ ] **Golf Ball is Rigidbody**
   - [ ] **Golf Ball Reacts to Club (SERVER-SIDE)**
