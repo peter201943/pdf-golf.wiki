@@ -1,6 +1,8 @@
 - **[Home](home)**
   - **[Project Management](project-management)**
   - **[Getting Started](getting-started)**
+- **Status**
+  - **[Status One](status-1)**
 - **[Design](design)**
   - **[Overview](overview)**
   - **[Crazy Idea](crazy-idea)**
