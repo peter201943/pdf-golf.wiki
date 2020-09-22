@@ -85,6 +85,7 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - I'll come back here over time to try and describe how this is going
 - **`2020-09-22T16:09:00`**: Cleanup Repos, move files around, have music files to hopefully add to the atmosphere
 - **`2020-09-22T16:28:00`**: Fix Wiki, Remove Superfluous sections, add *this* page
+- **`2020-09-22T16:41:00`**: Add Folders, Scenes, Scripts, HACK folder
 
 
 
