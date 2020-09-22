@@ -1,11 +1,11 @@
----
-tag: [ci-491, griefers-golf, gg, pdf, project-dayfairer, peter, rant, todo, plan, future, work, omg, drexel]
-change:
-- time: 2020-09-22T15:59:00
-  user:
-    name: Peter Mangelsdorf
-    email: pjm349@drexel.edu
----
+---  
+tag: [ci-491, griefers-golf, gg, pdf, project-dayfairer, peter, rant, todo, plan, future, work, omg, drexel]  
+change:  
+- time: 2020-09-22T15:59:00  
+  user:  
+    name: Peter Mangelsdorf  
+    email: pjm349@drexel.edu  
+---  
 
 
 
