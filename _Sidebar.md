@@ -1,4 +1,5 @@
-- **[Home](home)**
+- **Basic**
+  - **[Home](home)**
   - **[Project Management](project-management)**
   - **[Getting Started](getting-started)**
 - **Status**
