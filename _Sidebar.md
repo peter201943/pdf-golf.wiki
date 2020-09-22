@@ -4,12 +4,12 @@
   - **[Getting Started](getting-started)**
 - **Status**
   - **[Status One](status-1)**
-- **[Design](design)**
+- **Design**
   - **[Overview](overview)**
   - **[Crazy Idea](crazy-idea)**
-- **[Sprints](sprints)**
+- **Sprints**
   - **[Sprint 1](goals-for-first-sprint)**
-- **[Tech](tech)**
+- **Tech**
   - **[Networking](networking)**
   - **[Comparing Network Protocols](comparing-network-protocols)**
   - **[Comparing Networking Strategies](comparing-networking-strategies)**
@@ -21,13 +21,13 @@
   - **[Saving](saving)**
   - **[Semantic Segmentation](semantic-segmentation)**
   - **[Audio over Internet](audio-over-internet)**
-- **[Documentation](documentation)**
+- **Documentation**
   - **[Writing Wikis](writing-wikis)**
   - **[A Good Proposal](a-good-proposal)**
   - **[Breakdown of A Good Proposal](breakdown-of-a-good-proposal)**
-- **[Content Creation](content-creation)**
+- **Content Creation**
   - **[Scene Conventions](scene-conventions)**
-- **[Coding](coding)**
+- **Coding**
   - **[Code Conventions](code-conventions)**
   - **[Branch Conventions](branch-conventions)**
-- **[References](references)**
+  - **[Naming Styles](naming-styles)**
