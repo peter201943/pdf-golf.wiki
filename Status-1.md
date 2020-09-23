@@ -116,6 +116,8 @@ I didn't get enough time to finish messing around with cleaning up the network m
 ### [Gravity Ace Devlog: How I code animation and behavior in Godot Engine](https://www.youtube.com/watch?v=cSbKU0-Yozo)
 - note the heavy use of `signals`, `nodes`, and `groups`
 - also note the implied lifecycle of the object
+### [Fugitive 3D Source Code](https://github.com/FugitiveTheGame/Fugitive3D)
+- better network code?
 
 
 
