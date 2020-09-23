@@ -85,6 +85,10 @@ I didn't get enough time to finish messing around with cleaning up the network m
 ## References
 ### [Introduction into Godot 3D Physics part 1](https://www.youtube.com/watch?v=SI1bmViq1JA)
 - use this for the golf-club
+- forces, etc
+### [Introduction into Godot 3D Physics part 2](https://www.youtube.com/watch?v=twodQHm0gxw)
+- Aiming
+- Scoring
 ### [Godot 3.1: Kinematic to Rigid Body Interaction](https://www.youtube.com/watch?v=C-Sn55e5wnk)
 ### [Starting a Simple Physics Game Framework in Godot Engine](https://www.youtube.com/watch?v=LuIOFrkKLH0)
 ### [Godot - Fixed Timestep Interpolation](https://www.youtube.com/watch?v=LBdkdCffmc0)
