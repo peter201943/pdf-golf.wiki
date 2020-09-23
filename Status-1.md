@@ -118,6 +118,8 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - also note the implied lifecycle of the object
 ### [Fugitive 3D Source Code](https://github.com/FugitiveTheGame/Fugitive3D)
 - better network code?
+- *Very* damn fine good code.
+- See the stuff regarding vehicle physics (vehicle == rigidbody, use for golf-ball)
 
 
 
