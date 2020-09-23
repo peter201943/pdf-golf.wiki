@@ -82,12 +82,46 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 
+## References
+### [Introduction into Godot 3D Physics part 1](https://www.youtube.com/watch?v=SI1bmViq1JA)
+- WATCH
+### [Godot 3.1: Kinematic to Rigid Body Interaction](https://www.youtube.com/watch?v=C-Sn55e5wnk)
+### [Starting a Simple Physics Game Framework in Godot Engine](https://www.youtube.com/watch?v=LuIOFrkKLH0)
+### [Godot - Fixed Timestep Interpolation](https://www.youtube.com/watch?v=LBdkdCffmc0)
+- WATCH
+### [Godot Multiplayer Server Structure Tutorial | Godot Dedicated Server #2](https://www.youtube.com/watch?v=KC0PuGB98SE)
+### [Physics based plane controller - Godot 3.2.2 - RigidBody](https://www.youtube.com/watch?v=k4OwmuHHUyc)
+### [Godot Error: Invalid call. Nonexistent function '...' in base '...'](https://www.youtube.com/watch?v=h3T8gKo_ZuA)
+- WATCH
+### [Godot 3D high-level multiplayer API w/interpolation demonstration.](https://www.youtube.com/watch?v=zj2N_wIwJlM)
+- WATCH
+### [Multiplayer Third Person Shooter (Godot Engine)](https://www.youtube.com/watch?v=Trf07bUsllY)
+- WATCH
+### [Garry's mod style Physics Gun in Godot Engine (I fail at maths)](https://www.youtube.com/watch?v=0qANLdxsaMc)
+- WATCH
+### [[SwordsMasters Devlog - 5] Designing attacks and sending across Network in Godot](https://www.youtube.com/watch?v=9-moCwB1n3g)
+### [Intro to Multiplayer in Godot (2): Player Overview (tutorial)](https://www.youtube.com/watch?v=XnkwuOLV2rE)
+- WATCH (lifetimes, communication)
+### [Rocketschmeers - Godot Multiplayer Network Tutorial](https://www.youtube.com/watch?v=LIK5tRzGAHw)
+### [Streaming network sync between worlds (player movement / ship init / etc) - Rusty game Dev in Godot](https://www.youtube.com/watch?v=BlG1rxlg5xs)
+### [How I recreated Fortnite's Character Controller in Godot](https://www.youtube.com/watch?v=eur2Y-z9XAo)
+- use this!!!
+### [I Remade My Biopunk Rpg with PS1 Graphics - Thouest Thee Devlog 4](https://www.youtube.com/watch?v=2qB3CNvOoGg)
+- note the character controller, breakup into lots of nodes
+- also note parenting of items under the `camera`
+### [Gravity Ace Devlog: How I code animation and behavior in Godot Engine](https://www.youtube.com/watch?v=cSbKU0-Yozo)
+- note the heavy use of `signals`, `nodes`, and `groups`
+- also note the implied lifecycle of the object
+
+
+
+
 ## Progress
 - I'll come back here over time to try and describe how this is going
 - **`2020-09-22T16:09:00`**: Cleanup Repos, move files around, have music files to hopefully add to the atmosphere
 - **`2020-09-22T16:28:00`**: Fix Wiki, Remove Superfluous sections, add *this* page
 - **`2020-09-22T16:41:00`**: Add Folders, Scenes, Scripts, HACK folder
-
+- **`2020-09-23T09:41:00`**: Add References, Review References for Hints on Networked RigidBodies
 
 
 
