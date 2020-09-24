@@ -143,6 +143,14 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 
+## Misc/DeleteMe
+- how to explore transformation of objects over time as a continuous stream?
+- how to compile nodes into simplest form (SOA) given scene information?
+- how to formalize node relationships into a schematized-DSL?
+- how to become a schema-editor and not just a schema-fulfiller?
+
+
+
 
 
 
