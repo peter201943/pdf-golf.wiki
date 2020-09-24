@@ -185,9 +185,7 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 
-## RPC Notes
-
-### [Function Decorators](https://docs.godotengine.org/en/3.2/classes/class_multiplayerapi.html#enumerations)
+## RPC Examples
 
 #### Instance Terminology
 - **ME:** Myself
@@ -326,6 +324,11 @@ rpc("stun") # I am stunning my master AND myself
 # rpc_id(3, "stun") # Illegal
 ```
 
+
+
+## RPC Notes
+
+### [Function Decorators](https://docs.godotengine.org/en/3.2/classes/class_multiplayerapi.html#enumerations)
 
 ### RPC or RSET
 - **`rpc("function", arguments)`:** Call a Function
