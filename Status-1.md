@@ -188,83 +188,127 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 ### [Function Decorators](https://docs.godotengine.org/en/3.2/classes/class_multiplayerapi.html#enumerations)
 
-#### Setup
+#### Instance Terminology
+- **ME:** Myself
+- **ANYONE:** Someone Else who does NOT have my exact same TYPE
+- **INSTANCE:** Someone Else who HAS my exact same TYPE
+- **PUPPET:**   Someone Else who HAS my exact same TYPE **AND I CONTROL THEM**
+- **MASTER:**   Someone Else who HAS my exact same TYPE **AND CONTROLS ME**
+
+#### Call Types
 ```gdscript
 rpc("stun")       # calls this on every network copy of **myself**
 rpc_id(2, "stun") # calls stun on whoever is #2. They MUST be their own master (cannot call on puppets, we don't have the authority to mess with them)
+
+# someone else's script
+rpc_id(2, "stun") # calls stun on whoever is #2 from someplace else
 ```
 
 #### ` `
-**I** can call this on **ME** and this will only affect **ME**
+- **I** can call this on **ME** and this will only affect **ME**.
+- **NO-ONE** can call this on **ME**.
+- **INSTANCES OF ME** can call this on **THEMSELVES**.
 ```gdscript
 func stun():
     stunned = true
 
+# master/puppet
 rpc("stun") # I am stunning myself
 # rpc_id(2, "stun") # Illegal, cannot stun my clones
 
-# on someone else's script
+# anyone
 # rpc_id(2, "stun") # Illegal, cannot stun someone else
+# rpc_id(3, "stun") # Illegal, cannot stun their clones either
 ```
 
 #### `remote`
-**A COPY OF ME** can call this on **ME** and it will affect **EVERYONE WHO IS A COPY OF ME** *except* whoever called it
+- **ANYONE** can call this on **ME** and it will affect **ONLY ME**
 ```gdscript
 remote func stun():
     stunned = true
 
-rpc("stun") # I am stunning every clone of myself
-rpc_id(2, "stun") # I am stunning a particular clone
+# master/puppet
+# rpc("stun") # Illegal, I cannot stun myself
+rpc_id(3, "stun") # I am stunning a particular instance of myself
 
-# on someone else's script
-rpc_id(2, "stun") # I am stunning this copy of *THEM*
+# anyone
+rpc_id(2, "stun") # I am stunning *THEM*
+rpc_id(3, "stun") # I am stunning this puppet of *THEM*
 ```
 
 #### `remotesync`
-**A COPY OF ME** or **I** can call this on **ME** and it will affect **EVERYONE WHO IS A COPY OF ME**
+- **AN INSTANCE OF ME** or **I** can call this on **ME** and it will affect **ME** and **THEM**
 ```gdscript
 remotesync func stun():
     stunned = true
 
-rpc("stun") # I am stunning every clone of myself AND myself too
+# master/puppet
+rpc("stun") # I am stunning myself
+rpc_id(2, "stun") # I am stunning a particular instance of myself AND myself
+
+# anyone
+rpc_id(2, "stun") # I am stunning this instance of *THEM* AND myself
+rpc_id(3, "stun") # I am stunning one of their *puppets* AND myself
 ```
 
 #### `puppet`
-**A COPY OF ME** can call this on **ME**, but I will only do it if **I** am a **Puppet** of that copy
+- **MY MASTER** can call this on **ME**, and it will affect **ONLY ME**
 ```gdscript
 puppet func stun():
     stunned = true
 
+# master
 rpc("stun") # I am stunning every *puppet* of myself
-rpc_id(2, "stun") # I am stunning a particular *puppet*
+rpc_id(3, "stun") # I am stunning a particular *puppet* of myself
 
-# on someone else's script
-# rpc_id(2, "stun") # Illegal, can't mess with their puppet
+# puppet
+# rpc("stun") # Illegal, cannot stun my master
+# rpc_id(3, "stun") # Illegal, cannot stun self or anyone who is puppet
+
+# anyone
+# rpc_id(2, "stun") # I am stunning them, which then only stuns their puppets? MAYBE?
+# rpc_id(3, "stun") # Illegal, can't mess with their puppets
 ```
 
 #### `puppetsync`
-**A COPY OF ME** can call this on **ME**, but I will only do it if **I** am a **Puppet** of that copy.    
-Also calls on **WHOEVER CALLED IT**.  
+- **MY MASTER** can call this on **ME**, and it will affect **ME** and **MY MASTER**
 ```gdscript
 puppetsync func stun():
     stunned = true
 
-rpc("stun") # I am stunning every *puppet* of myself AND myself too
-# rpc_id(2, "stun") # improper use
+# master
+rpc("stun") # I am stunning myself AND every *puppet* of myself
+rpc_id(3, "stun") # I am stunning a particular *puppet* of myself AND myself
+
+# puppet
+# rpc("stun") # Illegal, cannot call on self or master
+rpc_id(3, "stun") # Illegal, cannot call on self or master
+
+# anyone
+# rpc_id(2, "stun") # I am stunning them, which then stuns them and their puppets? MAYBE?
+# rpc_id(3, "stun") # Illegal, can't mess with their puppets
 ```
 
 #### `master`
-**ANYONE** can call this on **ME**, but I will only do it if **I** am my own **MASTER**.  
-My **PUPPETS** will ignore this message.  
+- **MY PUPPETS** can call this on **ME** and it will affect **ONLY ME**
 ```gdscript
 master func stun():
     stunned = true
 
+# master
+# rpc("stun") # I cannot stun myself
+# rpc_id(3, "stun") # I cannot stun my puppets
+
+# puppet
 rpc("stun") # I am stunning my master
-rpc_id(2, "stun") # I am stunning whoever is the master of this lot
+# rpc_id(3, "stun") # I cannot stun myself/any puppet
+
+# anyone
+# rpc_id(2, "stun") # Illegal, cannot stun them
+# rpc_id(3, "stun") # Illegal, can't mess with their puppets
 ```
 
-#### `mastersync`
+#### `mastersync` FIXME
 **ANYONE** can call this on **ME**, but I will only do it if **I** am my own **MASTER**.  
 My **PUPPETS** will ignore this message.  
 If one of my **PUPPETS** calls this, they too will do it.  
@@ -272,6 +316,7 @@ If one of my **PUPPETS** calls this, they too will do it.
 mastersync func stun():
     stunned = true
 
+# puppet
 rpc("stun") # I am stunning my master AND myself too
 # rpc_id(2, "stun") # improper use
 ```
