@@ -149,6 +149,11 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 ## RigidBody Player
+
+### [Question : Should I use KinematicBody or Rigidbody . .](https://godotforums.org/discussion/22046/question-should-i-use-kinematicbody-or-rigidbody)
+- ***THIS***
+- also incredibly useful/helpful
+
 ### [3D Character/RigidBody Movement](https://godotengine.org/qa/20080/3d-character-rigidbody-movement)
 - note that the player is just a sphere, with a separate animated mesh
 - not helpful to some who are on a hill, but is good with inertia
@@ -170,22 +175,129 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 
-## Notes
-### Function Decorators
-- **`remote`:** someone else can call this via `rpc`
-- **`remotesync`:** 
-- **`sync`:**
-- **`puppet`:**
-- **`master`:**
+
+## RPC Docs
+- [High-level multiplayer](https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html)
+- [MultiplayerAPI](https://docs.godotengine.org/en/3.2/classes/class_multiplayerapi.html)
+- [Godot Networking Basics](https://gitlab.com/menip/godot-multiplayer-tutorials/blob/master/NetworkingBasics.md)
+
+
+
+
+## RPC Notes
+
+### [Function Decorators](https://docs.godotengine.org/en/3.2/classes/class_multiplayerapi.html#enumerations)
+
+#### Setup
+```gdscript
+rpc("stun")       # calls this on every network copy of **myself**
+rpc_id(2, "stun") # calls stun on whoever is #2. They MUST be their own master (cannot call on puppets, we don't have the authority to mess with them)
+```
+
+#### ` `
+**I** can call this on **ME** and this will only affect **ME**
+```gdscript
+func stun():
+    stunned = true
+
+rpc("stun") # I am stunning myself
+# rpc_id(2, "stun") # Illegal, cannot stun my clones
+
+# on someone else's script
+# rpc_id(2, "stun") # Illegal, cannot stun someone else
+```
+
+#### `remote`
+**A COPY OF ME** can call this on **ME** and it will affect **EVERYONE WHO IS A COPY OF ME** *except* whoever called it
+```gdscript
+remote func stun():
+    stunned = true
+
+rpc("stun") # I am stunning every clone of myself
+rpc_id(2, "stun") # I am stunning a particular clone
+
+# on someone else's script
+rpc_id(2, "stun") # I am stunning this copy of *THEM*
+```
+
+#### `remotesync`
+**A COPY OF ME** or **I** can call this on **ME** and it will affect **EVERYONE WHO IS A COPY OF ME**
+```gdscript
+remotesync func stun():
+    stunned = true
+
+rpc("stun") # I am stunning every clone of myself AND myself too
+```
+
+#### `puppet`
+**A COPY OF ME** can call this on **ME**, but I will only do it if **I** am a **Puppet** of that copy
+```gdscript
+puppet func stun():
+    stunned = true
+
+rpc("stun") # I am stunning every *puppet* of myself
+rpc_id(2, "stun") # I am stunning a particular *puppet*
+
+# on someone else's script
+# rpc_id(2, "stun") # Illegal, can't mess with their puppet
+```
+
+#### `puppetsync`
+**A COPY OF ME** can call this on **ME**, but I will only do it if **I** am a **Puppet** of that copy.    
+Also calls on **WHOEVER CALLED IT**.  
+```gdscript
+puppetsync func stun():
+    stunned = true
+
+rpc("stun") # I am stunning every *puppet* of myself AND myself too
+# rpc_id(2, "stun") # improper use
+```
+
+#### `master`
+**ANYONE** can call this on **ME**, but I will only do it if **I** am my own **MASTER**.  
+My **PUPPETS** will ignore this message.  
+```gdscript
+master func stun():
+    stunned = true
+
+rpc("stun") # I am stunning my master
+rpc_id(2, "stun") # I am stunning whoever is the master of this lot
+```
+
+#### `mastersync`
+**ANYONE** can call this on **ME**, but I will only do it if **I** am my own **MASTER**.  
+My **PUPPETS** will ignore this message.  
+If one of my **PUPPETS** calls this, they too will do it.  
+```gdscript
+mastersync func stun():
+    stunned = true
+
+rpc("stun") # I am stunning my master AND myself too
+# rpc_id(2, "stun") # improper use
+```
+
+
 ### RPC or RSET
 - **`rpc()`:** Call a Method (function calls)
 - **`rset()`:** Synchronize Attributes (variable values)
+
 ### ID
 - **`rpc_id()`:** Call function with my id (use to choose which puppet)
 - **`rset_id()`:** Set value with my id (use to choose which puppet)
+
 ### Reliable
 - **`rpc()`:** Takes longer, but handles error
 - **`rpc_unreliable()`:** No error handling, fast
+
+
+
+
+
+
+
+
+
+
 
 
 
