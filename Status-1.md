@@ -132,4 +132,14 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 
+## RigidBody Player
+### [3D Character/RigidBody Movement](https://godotengine.org/qa/20080/3d-character-rigidbody-movement)
+- note that the player is just a sphere, with a separate animated mesh
+- not helpful to some who are on a hill, but is good with inertia
+- can we apply this in time for the hack?
+
+
+
+
+
 
