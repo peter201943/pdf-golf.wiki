@@ -83,40 +83,56 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 
 ## References
+
 ### [Introduction into Godot 3D Physics part 1](https://www.youtube.com/watch?v=SI1bmViq1JA)
 - use this for the golf-club
 - forces, etc
+
 ### [Introduction into Godot 3D Physics part 2](https://www.youtube.com/watch?v=twodQHm0gxw)
 - Aiming
 - Scoring
+
 ### [Godot 3.1: Kinematic to Rigid Body Interaction](https://www.youtube.com/watch?v=C-Sn55e5wnk)
 - ***HIGHLY*** important for the hack, this is how I will do things
+
 ### [Starting a Simple Physics Game Framework in Godot Engine](https://www.youtube.com/watch?v=LuIOFrkKLH0)
+
 ### [Godot - Fixed Timestep Interpolation](https://www.youtube.com/watch?v=LBdkdCffmc0)
 - meh.
 - may already be integrated into godot. must investigate
+
 ### [Godot Multiplayer Server Structure Tutorial | Godot Dedicated Server #2](https://www.youtube.com/watch?v=KC0PuGB98SE)
+
 ### [Physics based plane controller - Godot 3.2.2 - RigidBody](https://www.youtube.com/watch?v=k4OwmuHHUyc)
-### [Godot Error: Invalid call. Nonexistent function '...' in base '...'](https://www.youtube.com/watch?v=h3T8gKo_ZuA)
-- WATCH
+
 ### [Godot 3D high-level multiplayer API w/interpolation demonstration.](https://www.youtube.com/watch?v=zj2N_wIwJlM)
 - demos use of interpolation
+
 ### [Garry's mod style Physics Gun in Godot Engine (I fail at maths)](https://www.youtube.com/watch?v=0qANLdxsaMc)
 - eh... use for later
 - especially trap placement
+
 ### [[SwordsMasters Devlog - 5] Designing attacks and sending across Network in Godot](https://www.youtube.com/watch?v=9-moCwB1n3g)
+
 ### [Intro to Multiplayer in Godot (2): Player Overview (tutorial)](https://www.youtube.com/watch?v=XnkwuOLV2rE)
 - WATCH (lifetimes, communication)
+
 ### [Rocketschmeers - Godot Multiplayer Network Tutorial](https://www.youtube.com/watch?v=LIK5tRzGAHw)
+
 ### [Streaming network sync between worlds (player movement / ship init / etc) - Rusty game Dev in Godot](https://www.youtube.com/watch?v=BlG1rxlg5xs)
+
 ### [I Remade My Biopunk Rpg with PS1 Graphics - Thouest Thee Devlog 4](https://www.youtube.com/watch?v=2qB3CNvOoGg)
 - note the character controller, breakup into lots of nodes
 - also note parenting of items under the `camera`
+
 ### [Fugitive 3D Source Code](https://github.com/FugitiveTheGame/Fugitive3D)
 - better network code?
 - *Very* damn fine good code.
 - See the stuff regarding vehicle physics (vehicle == rigidbody, use for golf-ball)
 - no idea how to implement this in time for the hack
+
+### [Godot Networking Basics](https://gitlab.com/menip/godot-multiplayer-tutorials/blob/master/NetworkingBasics.md)
+- excellent stuff, covers the API in Godot
 
 
 
@@ -139,7 +155,10 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - can we apply this in time for the hack?
 ### [RigidBody player class walking up stairs?](https://godotforums.org/discussion/19140/rigidbody-player-class-walking-up-stairs)
 - notes here
-
+### [Any Way to lock a RigidBody2D's movement in one axis?](https://godotengine.org/qa/12559/any-way-to-lock-a-rigidbody2ds-movement-in-one-axis)
+- ugly
+### [How can I PROPERLY sync RigidBodies in a 3D multiplayer game?](https://godotengine.org/qa/60362/how-can-i-properly-sync-rigidbodies-in-a-3d-multiplayer-game)
+- also ugly
 
 
 
@@ -148,6 +167,27 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - how to compile nodes into simplest form (SOA) given scene information?
 - how to formalize node relationships into a schematized-DSL?
 - how to become a schema-editor and not just a schema-fulfiller?
+
+
+
+## Notes
+### Function Decorators
+- **`remote`:** someone else can call this via `rpc`
+- **`remotesync`:** 
+- **`sync`:**
+- **`puppet`:**
+- **`master`:**
+### RPC or RSET
+- **`rpc()`:** Call a Method (function calls)
+- **`rset()`:** Synchronize Attributes (variable values)
+### ID
+- **`rpc_id()`:** Call function with my id (use to choose which puppet)
+- **`rset_id()`:** Set value with my id (use to choose which puppet)
+### Reliable
+- **`rpc()`:** Takes longer, but handles error
+- **`rpc_unreliable()`:** No error handling, fast
+
+
 
 
 
