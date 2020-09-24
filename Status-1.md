@@ -197,10 +197,11 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 #### Call Types
 ```gdscript
+# master/puppet
 rpc("stun")       # calls this on every network copy of **myself**
 rpc_id(2, "stun") # calls stun on whoever is #2. They MUST be their own master (cannot call on puppets, we don't have the authority to mess with them)
 
-# someone else's script
+# anyone
 rpc_id(2, "stun") # calls stun on whoever is #2 from someplace else
 ```
 
@@ -214,11 +215,11 @@ func stun():
 
 # master/puppet
 rpc("stun") # I am stunning myself
-# rpc_id(2, "stun") # Illegal, cannot stun my clones
+# rpc_id(2, "stun") # Illegal, cannot stun my master/puppets
 
 # anyone
 # rpc_id(2, "stun") # Illegal, cannot stun someone else
-# rpc_id(3, "stun") # Illegal, cannot stun their clones either
+# rpc_id(3, "stun") # Illegal, cannot stun their master/puppets
 ```
 
 #### `remote`
@@ -309,26 +310,29 @@ rpc("stun") # I am stunning my master
 ```
 
 #### `mastersync` FIXME
-**ANYONE** can call this on **ME**, but I will only do it if **I** am my own **MASTER**.  
-My **PUPPETS** will ignore this message.  
-If one of my **PUPPETS** calls this, they too will do it.  
+**MY PUPPETS** can call this on **ME** and this will affect **ME** and **THE CALLING PUPPET**
 ```gdscript
 mastersync func stun():
     stunned = true
 
+# master
+# rpc("stun") # Illegal, cannot call on self
+# rpc_id(3, "stun") # Illegal, cannot call on a puppet
+
 # puppet
-rpc("stun") # I am stunning my master AND myself too
-# rpc_id(2, "stun") # improper use
+rpc("stun") # I am stunning my master AND myself
+# rpc_id(2, "stun") # Illegal
+# rpc_id(3, "stun") # Illegal
 ```
 
 
 ### RPC or RSET
-- **`rpc()`:** Call a Method (function calls)
-- **`rset()`:** Synchronize Attributes (variable values)
+- **`rpc("function", arguments)`:** Call a Function
+- **`rset("variable", value)`:**    Set a Variable
 
 ### ID
-- **`rpc_id()`:** Call function with my id (use to choose which puppet)
-- **`rset_id()`:** Set value with my id (use to choose which puppet)
+- **`rpc_id(int, "function", arguments)`:** Call this person's function
+- **`rset_id(int, variable, arguments)`:**  Set this person's value
 
 ### Reliable
 - **`rpc()`:** Takes longer, but handles error
