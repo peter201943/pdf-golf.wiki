@@ -180,6 +180,7 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - [High-level multiplayer](https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html)
 - [MultiplayerAPI](https://docs.godotengine.org/en/3.2/classes/class_multiplayerapi.html)
 - [Godot Networking Basics](https://gitlab.com/menip/godot-multiplayer-tutorials/blob/master/NetworkingBasics.md)
+- [Clarification on RPC puppet/master](https://www.reddit.com/r/godot/comments/estrpa/clarification_on_rpc_puppetmaster/)
 
 
 
