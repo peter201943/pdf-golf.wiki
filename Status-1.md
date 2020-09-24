@@ -187,14 +187,14 @@ I didn't get enough time to finish messing around with cleaning up the network m
 
 ## RPC Examples
 
-#### Instance Terminology
+### Instance Terminology
 - **ME:** Myself
 - **ANYONE:** Someone Else who does NOT have my exact same TYPE
 - **INSTANCE:** Someone Else who HAS my exact same TYPE
 - **PUPPET:**   Someone Else who HAS my exact same TYPE **AND I CONTROL THEM**
 - **MASTER:**   Someone Else who HAS my exact same TYPE **AND CONTROLS ME**
 
-#### Call Types
+### Call Types
 ```gdscript
 # master/puppet
 rpc("stun")       # calls this on every network copy of **myself**
@@ -204,7 +204,7 @@ rpc_id(2, "stun") # calls stun on whoever is #2. They MUST be their own master (
 rpc_id(2, "stun") # calls stun on whoever is #2 from someplace else
 ```
 
-#### ` `
+### ` `
 - **I** can call this on **ME** and this will only affect **ME**.
 - **NO-ONE** can call this on **ME**.
 - **INSTANCES OF ME** can call this on **THEMSELVES**.
@@ -221,7 +221,7 @@ rpc("stun") # I am stunning myself
 # rpc_id(3, "stun") # Illegal, cannot stun their master/puppets
 ```
 
-#### `remote`
+### `remote`
 - **ANYONE** can call this on **ME** and it will affect **ONLY ME**
 ```gdscript
 remote func stun():
@@ -236,7 +236,7 @@ rpc_id(2, "stun") # I am stunning *THEM*
 rpc_id(3, "stun") # I am stunning this puppet of *THEM*
 ```
 
-#### `remotesync`
+### `remotesync`
 - **AN INSTANCE OF ME** or **I** can call this on **ME** and it will affect **ME** and **THEM**
 ```gdscript
 remotesync func stun():
@@ -251,7 +251,7 @@ rpc_id(2, "stun") # I am stunning this instance of *THEM* AND myself
 rpc_id(3, "stun") # I am stunning one of their *puppets* AND myself
 ```
 
-#### `puppet`
+### `puppet`
 - **MY MASTER** can call this on **ME**, and it will affect **ONLY ME**
 ```gdscript
 puppet func stun():
@@ -270,7 +270,7 @@ rpc_id(3, "stun") # I am stunning a particular *puppet* of myself
 # rpc_id(3, "stun") # Illegal, can't mess with their puppets
 ```
 
-#### `puppetsync`
+### `puppetsync`
 - **MY MASTER** can call this on **ME**, and it will affect **ME** and **MY MASTER**
 ```gdscript
 puppetsync func stun():
@@ -289,7 +289,7 @@ rpc_id(3, "stun") # Illegal, cannot call on self or master
 # rpc_id(3, "stun") # Illegal, can't mess with their puppets
 ```
 
-#### `master`
+### `master`
 - **MY PUPPETS** can call this on **ME** and it will affect **ONLY ME**
 ```gdscript
 master func stun():
@@ -308,7 +308,7 @@ rpc("stun") # I am stunning my master
 # rpc_id(3, "stun") # Illegal, can't mess with their puppets
 ```
 
-#### `mastersync` FIXME
+### `mastersync` FIXME
 **MY PUPPETS** can call this on **ME** and this will affect **ME** and **THE CALLING PUPPET**
 ```gdscript
 mastersync func stun():
