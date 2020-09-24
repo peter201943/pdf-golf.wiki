@@ -137,6 +137,9 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - note that the player is just a sphere, with a separate animated mesh
 - not helpful to some who are on a hill, but is good with inertia
 - can we apply this in time for the hack?
+### [RigidBody player class walking up stairs?](https://godotforums.org/discussion/19140/rigidbody-player-class-walking-up-stairs)
+- notes here
+
 
 
 
