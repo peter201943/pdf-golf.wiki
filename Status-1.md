@@ -90,36 +90,33 @@ I didn't get enough time to finish messing around with cleaning up the network m
 - Aiming
 - Scoring
 ### [Godot 3.1: Kinematic to Rigid Body Interaction](https://www.youtube.com/watch?v=C-Sn55e5wnk)
+- ***HIGHLY*** important for the hack, this is how I will do things
 ### [Starting a Simple Physics Game Framework in Godot Engine](https://www.youtube.com/watch?v=LuIOFrkKLH0)
 ### [Godot - Fixed Timestep Interpolation](https://www.youtube.com/watch?v=LBdkdCffmc0)
-- WATCH
+- meh.
+- may already be integrated into godot. must investigate
 ### [Godot Multiplayer Server Structure Tutorial | Godot Dedicated Server #2](https://www.youtube.com/watch?v=KC0PuGB98SE)
 ### [Physics based plane controller - Godot 3.2.2 - RigidBody](https://www.youtube.com/watch?v=k4OwmuHHUyc)
 ### [Godot Error: Invalid call. Nonexistent function '...' in base '...'](https://www.youtube.com/watch?v=h3T8gKo_ZuA)
 - WATCH
 ### [Godot 3D high-level multiplayer API w/interpolation demonstration.](https://www.youtube.com/watch?v=zj2N_wIwJlM)
-- WATCH
-### [Multiplayer Third Person Shooter (Godot Engine)](https://www.youtube.com/watch?v=Trf07bUsllY)
-- WATCH
+- demos use of interpolation
 ### [Garry's mod style Physics Gun in Godot Engine (I fail at maths)](https://www.youtube.com/watch?v=0qANLdxsaMc)
-- WATCH
+- eh... use for later
+- especially trap placement
 ### [[SwordsMasters Devlog - 5] Designing attacks and sending across Network in Godot](https://www.youtube.com/watch?v=9-moCwB1n3g)
 ### [Intro to Multiplayer in Godot (2): Player Overview (tutorial)](https://www.youtube.com/watch?v=XnkwuOLV2rE)
 - WATCH (lifetimes, communication)
 ### [Rocketschmeers - Godot Multiplayer Network Tutorial](https://www.youtube.com/watch?v=LIK5tRzGAHw)
 ### [Streaming network sync between worlds (player movement / ship init / etc) - Rusty game Dev in Godot](https://www.youtube.com/watch?v=BlG1rxlg5xs)
-### [How I recreated Fortnite's Character Controller in Godot](https://www.youtube.com/watch?v=eur2Y-z9XAo)
-- use this!!!
 ### [I Remade My Biopunk Rpg with PS1 Graphics - Thouest Thee Devlog 4](https://www.youtube.com/watch?v=2qB3CNvOoGg)
 - note the character controller, breakup into lots of nodes
 - also note parenting of items under the `camera`
-### [Gravity Ace Devlog: How I code animation and behavior in Godot Engine](https://www.youtube.com/watch?v=cSbKU0-Yozo)
-- note the heavy use of `signals`, `nodes`, and `groups`
-- also note the implied lifecycle of the object
 ### [Fugitive 3D Source Code](https://github.com/FugitiveTheGame/Fugitive3D)
 - better network code?
 - *Very* damn fine good code.
 - See the stuff regarding vehicle physics (vehicle == rigidbody, use for golf-ball)
+- no idea how to implement this in time for the hack
 
 
 
