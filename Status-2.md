@@ -289,6 +289,73 @@
 
 
 
+# Unrelated Questions
+
+### Scope
+- Frank
+  - How big is this thing supposed to be?
+
+### How is work supposed to be broken up?
+- CCI v DIGM thing again
+
+### Have Art Directions been Set?
+- nobody knows (where are the artists?)
+
+
+
+
+# Final
+
+
+## What Games Are People Most Interested In?
+
+
+### Conner
+
+### Frank
+- *split*
+- **PDF** or **GJ**
+- *GG* seems tedious
+- more aspects to work on in *PDF*/*GJ*
+
+### Griffin
+- *Any*
+- **GG**
+- most potential, hardest to work on
+
+### Jake
+- networking is not my concern
+- 
+
+### Peter
+- *Any*
+- I just want to make you guys happy
+- Seems like I murdered your game (Jake, *GG*)
+- Abstract State Machines will be emphasis of *PDF*
+
+### Rex
+- **PDF**
+
+### Ryan
+- **don't know**
+- **GJ** or *GG*
+- conflicted, they all have problems
+- scope is too big/AAA idea?!?!
+- esp. *PDF*
+- *PDF* has potential for diversity
+- but also higher risk
+
+### Tom
+- **PDF**
+
+### Widdy
+- **PDF**
+- very easy to iterate on
+- dont want to crunch
+- (does not see iterability in GG)
+
+
+
 
 
 
