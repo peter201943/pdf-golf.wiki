@@ -4,6 +4,7 @@
   - **[Getting Started](getting-started)**
 - **Status**
   - **[Status One](status-1)**
+  - **[Status Two](status-2)**
 - **Design**
   - **[Overview](overview)**
   - **[Crazy Idea](crazy-idea)**
