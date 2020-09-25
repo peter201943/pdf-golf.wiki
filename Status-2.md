@@ -234,10 +234,10 @@
 
 ## Design Questions
 
-### Definition
+### Is this a Strategy Game?
 - maybe make it a game that parodies strategy/jrpg?
 
-### Discombobulation Scene (Sherlock)
+### Discombobulation Scene (Sherlock)?
 - or *SuperHot* planning?
 - get same feeling from *learning the bosses* in *Hollow Knight*
   - seems like you are just making it easier
@@ -248,14 +248,46 @@
   - have enemies with internal state that is affected by actions
   - have to "debug" the enemies over time to resolve the state
 
-### Effects of Time Travel
+### Effects of Time Travel?
 - Ryan
   - time travel should have consequences
-  - (think Undertale remembering your saves)
+  - (think *Undertale* remembering your saves)
 
-### Time Travel Not Important/That Drastic
+### Time Travel Not Important/That Drastic?
 - Ryan
   - (as opposed to save scumming)
+
+### This is Just Bash Scripting!?
+- Peter
+  - its like piping one command into another
+  - altering it
+  - going back in time (`up-arrow`) to mess with different compositions
+
+### Balancing Time Travel and Grind?
+- Widdy
+  - Probe the enemies, see what they will do
+  - Felt like fights will need to be incredibly hard
+  - How to avoid getting lost in time travel?
+  - Not having a time-travel draw-back
+
+### Idea is Intimidating?
+- Ryan
+  - Strategy is already hard to design for
+  - Especially turn order, going backwards and forwards
+
+### Future Programmer Work?
+- Peter
+  - see work with implementing a proper database
+- Jake
+  - Each battle is a programming assignment.
+- Peter
+  - Sounds like a lot of design and a little programming.
+  - But no big features?
+- Widdy
+  - More gradient, less pass/fail (compared to golf)
+
+
+
 
 
 
