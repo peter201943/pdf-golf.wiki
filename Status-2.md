@@ -191,7 +191,44 @@
 
 
 ### Game Demo
-- 
+- 3D third person view
+- dynamic battle menu
+- stats indicators
+- costs, health, damage
+- time travel/tree
+
+
+### Game Demo Questions
+
+#### What was your goal?
+- time travel
+- overworld-world travel
+
+#### challenges?
+- signals
+- theory
+- architecture
+- asynchrous?
+  - ui work
+
+#### Lessons/Advice?
+- features are locked to the godot in-engine editor
+- can annotate scripts with `class ...`
+  - but needs to be done from godot
+- when instancing scenes, good way and bad way
+  - `new()`: only instantiates scripts
+  - `instance()` script and child nodes
+
+#### Fire Emblem Three Houses?
+- what other differences were you planning on implementing?
+  - (especially regarding time-travel)
+  - expand on the time-tree?
+- Focus on Combat
+- Difference from Save/Load Scumming?
+  - make encounters very involved
+  - *experimentation* emphasis
+
+#### Remote Challenges?
 
 
 ### Design Doc
