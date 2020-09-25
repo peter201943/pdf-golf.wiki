@@ -301,6 +301,11 @@
 ### Have Art Directions been Set?
 - nobody knows (where are the artists?)
 
+### Negotiating Reservations
+- Widdy
+  - Find an easier way to do networking (Peter)
+  - Find more mechanics (**GJ**)
+
 
 
 
