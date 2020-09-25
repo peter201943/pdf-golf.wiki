@@ -274,6 +274,7 @@
 - Ryan
   - Strategy is already hard to design for
   - Especially turn order, going backwards and forwards
+  - Coming up with good *play* systems will be major work
 
 ### Future Programmer Work?
 - Peter
