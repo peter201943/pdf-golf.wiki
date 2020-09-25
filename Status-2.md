@@ -107,9 +107,94 @@
 
 
 
+## Griefers Golf
+
+
+### Questions
+
+
+#### What was your Goal?/Did you accomplish it?
+- multiplayer is working
+- most of gameplay not there yet
+
+#### Comments
+- ryan
+  - this is my personal favorite
+  - lot of room to be fun/scope
+  - networking will be tough
+  - very inspired by this
+- Widdy
+  - Is fun
+  - This game had the furthest departure from what was expected
+    - someone is playing golf on pc
+    - griefers playing on mobile
+  - which way is the game supposed to play
+
+#### porting to mobile?
+- may be an entire task for a single person
+
+#### Surprised by the Direction
+- Jake
+  - game feels *very* different
+  - *Attack on Titan* versus *Friendly Golf*
+- Peter
+  - dichotomy between villagers and golfers
+    - golfer griefs villagers by destroying their village
+    - villagers grief golfer with traps
+
+#### Warning
+- Design versus Implementation Dichotomy is Dangerous
+  - professors will *not* like this
+  - no relevant prototype to the GDD (where the hell is it?)
+- Will be under way more scrutiny
+  - Feels very split
+  - Will not care about networking
+  - "Is it Fun?"
+    - Peter
+      - limit interaction of golfer and world to golf ball
+        - cannot just pick up/hurt/smash players
+      - limit interaction of griefer to golfer to traps
+    - Ryan
+      - *Desperately* needs clarification on paper
+
+#### Networking
+- Peter
+  - Networking is Difficult, but not impossible
+  - found this project, should help immensely
+    - https://github.com/FugitiveTheGame/Fugitive3D
+- Ryan
+  - too hard?
+  - Peter
+    - mostly just unknowns
+- Widdy
+  - This is why I was excited for it
+  - *Simple Idea*, with *Complex Way of Going About It*
+  - **"What is the direction?"**
+- Frank
+  - large number of people problems/playtesting?
+    - quality will be difficult to maintain
+  - need to get a server
+
+
+### GDD
+- do we have one?
+
+
+### GDD Questions
+
+#### *FIND YOUR GDD*
 
 
 
+
+## Project Day Fairer
+
+
+### Game Demo
+- 
+
+
+### Design Doc
 
 
 
