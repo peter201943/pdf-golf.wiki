@@ -228,12 +228,33 @@
   - make encounters very involved
   - *experimentation* emphasis
 
-#### Remote Challenges?
+#### What does Progression Look Like?
+- expect drastic change/nothing defined right now
 
 
 ### Design Doc
+- "multi-dimensional play-focus" from time
 
 
+### Design Questions
+
+#### Definition
+- maybe make it a game that parodies strategy/jrpg?
+
+#### Discombobulation Scene (Sherlock)
+- or SuperHot planning?
+- get same feeling from *learning the bosses* in *Hollow Knight*
+  - seems like you are just making it easier
+  - how do we make this more interesting/complicated
+
+#### Finite Automata and Hidden State?
+- have enemeies with internal state that is affected by actions
+- have to "debug" the enemies over time to resolve the state
+
+#### Effects of Time Travel
+- Ryan
+  - time travel should have consequences
+  - (think Undertale remembering your saves)
 
 
 
