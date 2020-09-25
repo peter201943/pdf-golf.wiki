@@ -311,6 +311,8 @@
 
 
 ### Conner
+- *PDF*
+- more varied work/less physics
 
 ### Frank
 - *split*
@@ -324,8 +326,11 @@
 - most potential, hardest to work on
 
 ### Jake
+- **PDF**
+- (2. **GJ**)
 - networking is not my concern
-- 
+- *GG* in same vein as *Rag-Ball*
+- real-time multiplayer physics team sports play
 
 ### Peter
 - *Any*
@@ -344,6 +349,7 @@
 - esp. *PDF*
 - *PDF* has potential for diversity
 - but also higher risk
+- been doing a lot of board-game/turn-based play
 
 ### Tom
 - **PDF**
